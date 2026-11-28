@@ -1,0 +1,6 @@
+models/Product.class
+controllers/AuthController.class
+com/akuner/webit/resources/JakartaEE11Resource.class
+controllers/HomeController.class
+controllers/ProductController.class
+com/akuner/webit/JakartaRestConfiguration.class
